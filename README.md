@@ -1,18 +1,18 @@
-# Oregon Stoke & Blow
+ Oregon Surf Forecaster
 
-Oregon Stoke & Blow is my Python project for bringing Oregon surf and snow conditions together. I started it because I wanted to explore how weather and ocean data could help people decide where to go outside.
+Oregon Surf Forecaster is my Python project for looking up ocean conditions at Oregon beaches. The user chooses a beach, and the program matches it with a NOAA buoy station.
 
 ## What it does right now
 
-- Runs a small Flask website.
-- Shows an hourly Mt. Bachelor forecast from the National Weather Service.
-- Includes a separate Python script that reads current wave and wind observations from NOAA buoy 46089.
+- Lets the user choose Short Sands, Cannon Beach, Pacific City, or Seaside.
+- Matches the selected beach to a NOAA buoy station number.
+- Builds and prints the NOAA URL for that station.
 
-The surf data comes from an offshore buoy, so it gives a general ocean snapshot. It does not tell you the exact conditions at a specific beach. The website is still a work in progress, and the surf observations are not connected to the page yet.
+The program does not retrieve or display the buoy data yet. I’m still working on connecting the station URL to the NOAA request and showing the surf information.
 
 ## Run it locally
 
-You need Python and the `Flask` and `requests` packages. From the project folder, install them with:
+You need Python and the `requests` package. From the project folder, install it with:
 
 ```bash
-python -m pip install flask requests
+python -m pip install requests
