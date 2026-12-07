@@ -1,18 +1,21 @@
- Oregon Surf Forecaster
+# Oregon Surf Forecaster
 
-Oregon Surf Forecaster is my Python project for looking up ocean conditions at Oregon beaches. The user chooses a beach, and the program matches it with a NOAA buoy station.
+This is my Python project for checking surf observations at a few Oregon coast locations. I wanted to make something connected to surfing that I could use and keep improving.
 
-## What it does right now
+## What it does
 
-- Lets the user choose Short Sands, Cannon Beach, Pacific City, or Seaside.
-- Matches the selected beach to a NOAA buoy station number.
-- Builds and prints the NOAA URL for that station.
+- Lets you choose Short Sands, Cannon Beach, Pacific City, or Seaside.
+- Gets the latest available observations from a nearby NOAA buoy.
+- Displays swell and wind-wave height, period, direction, wind speed, and wind direction.
+- Uses a simple scoring system to give a Poor, Fair, or Good rating.
+- Warns you if the buoy report says its data may be more than two hours old.
 
-The program does not retrieve or display the buoy data yet. I’m still working on connecting the station URL to the NOAA request and showing the surf information.
+The rating is an estimate based on conditions I chose for this project. A buoy is offshore, so it does not show the exact conditions at a particular beach.
 
-## Run it locally
+## How to run it
 
-You need Python and the `requests` package. From the project folder, install it with:
+You need Python and the `requests` package. From the project folder, install the package and run the program:
 
 ```bash
 python -m pip install requests
+python main.py
